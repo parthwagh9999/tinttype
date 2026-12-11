@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>TintType</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><strong style="font-size:13px">Tt</strong></div>
+        <div><h1>TintType</h1><span class="sub">Color Picker &amp; Font Inspector</span></div>
+      </div>
+      <span class="pill muted tabular" id="activeColorPill" title="Click to copy active color">#4F46E5</span>
+    </header>
+
+    <div class="row">
+      <button class="btn btn-primary" id="pickBtn" style="flex:1">Pick Pixel Color</button>
+      <button class="btn" id="fontBtn" style="flex:1">Aa Inspect Fonts</button>
+    </div>
+
+    <section class="card col">
+      <div class="row">
+        <span class="section-label" style="margin:0">Page Color Palette</span>
+        <button class="btn btn-ghost btn-xs" id="rescanBtn" title="Rescan page colors">Rescan</button>
+      </div>
+      <div class="sw-grid" id="pageSwatches"></div>
+    </section>
+
+    <section class="card col">
+      <div class="row">
+        <span class="section-label" style="margin:0">Recent Swatches</span>
+        <div class="row" style="gap:6px">
+          <div class="segmented" id="fmtGroup" style="width:136px">
+            <button class="seg-btn active" data-fmt="hex">HEX</button>
+            <button class="seg-btn" data-fmt="rgb">RGB</button>
+            <button class="seg-btn" data-fmt="hsl">HSL</button>
+          </div>
+          <button class="btn btn-ghost btn-xs" id="clearRecentBtn" title="Clear recent swatches">Clear</button>
+        </div>
+      </div>
+      <div class="sw-grid" id="recentSwatches"></div>
+      <div class="row">
+        <span class="section-label" style="margin:4px 0 0">9-Step Shade Ramp</span>
+        <span class="muted-note tabular" id="rampLabel">#4F46E5</span>
+      </div>
+      <div id="shadeRamp" style="display:grid;grid-template-columns:repeat(9,1fr);gap:3px;height:22px"></div>
+    </section>
+
+    <section class="card col">
+      <div class="row">
+        <span class="section-label" style="margin:0">WCAG Contrast Checker</span>
+        <div class="row" style="gap:4px">
+          <button class="btn btn-ghost btn-xs" id="swapContrastBtn" title="Swap foreground and background">Swap</button>
+          <button class="btn btn-ghost btn-xs" id="resetContrastBtn" title="Reset contrast checker">Reset</button>
+        </div>
+      </div>
+      <div class="contrast-preview" id="contrastPreview">Aa Bb — Sample Preview Text</div>
+      <div class="row" style="gap:6px">
+        <label class="color-pair" title="Foreground color">
+          <input type="color" id="fgCol" value="#0F172A">
+          <input type="text" class="input hex-input tabular" id="fgHex" value="#0F172A" maxlength="7" aria-label="Foreground HEX">
+        </label>
+        <label class="color-pair" title="Background color">
+          <input type="color" id="bgCol" value="#FFFFFF">
+          <input type="text" class="input hex-input tabular" id="bgHex" value="#FFFFFF" maxlength="7" aria-label="Background HEX">
+        </label>
+      </div>
+      <div class="row">
+        <span class="pill accent tabular" id="wcagOut" style="flex:1;justify-content:center">18.10:1 · AAA Pass</span>
+      </div>
+    </section>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

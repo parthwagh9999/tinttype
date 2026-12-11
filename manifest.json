@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "TintType \u2014 Color Picker & Font Inspector",
+  "version": "1.0.0",
+  "description": "Pixel EyeDropper, hover font inspector, page palette extractor, and WCAG contrast checker.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "TintType"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
