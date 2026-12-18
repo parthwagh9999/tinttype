@@ -6,6 +6,16 @@
 
 ![TintType Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Color Swatches & Eyedropper | 2. HSL / RGB / HEX Converter |
+| :---: | :---: |
+| ![1. Color Swatches & Eyedropper](docs/01-overview.png)<br>_Extracts dominant webpage colors with 9-step shade ramps._ | ![2. HSL / RGB / HEX Converter](docs/02-action.png)<br>_Switch color tokens cleanly between HEX, RGB, and HSL._ |
+
+| 3. Live WCAG Contrast Checker | 4. Font & Token Inspector |
+| :---: | :---: |
+| ![3. Live WCAG Contrast Checker](docs/03-controls.png)<br>_Verifies AA / AAA text contrast ratios dynamically._ | ![4. Font & Token Inspector](docs/04-result.png)<br>_Inspect page typography specs and export token values._ |
+
 ## Overview
 Pixel EyeDropper, hover font inspector, page palette extractor, and WCAG contrast checker. Built using `Toolbar Action Popup` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -51,6 +61,10 @@ README.md
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
